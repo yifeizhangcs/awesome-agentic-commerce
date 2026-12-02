@@ -2,6 +2,16 @@
 
 This log records reviewed community suggestions, their final placement, and the public maintainer response. Project capabilities are based on the linked primary documentation; inclusion does not certify deployment, payment execution, security, or research quality.
 
+## 2026-12-01 — Five-PR screening
+
+| PR | Decision | Evidence and placement |
+|---|---|---|
+| [#23 Transaction Closure](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/23) | Merged in `1fa376f` | Trust, Safety & Ecosystem Measurement. The [position preprint](https://doi.org/10.20944/preprints202604.1860.v1) proposes delegated authorization, transaction recovery, and a benchmark design covering refunds and disputes. |
+| [#25 Tallygator Readiness Index](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/25) | Merged in `ac60a2e` | Industry Reports & Whitepapers. The [vendor report](https://tallygator.com/research/agent-readiness-index) documents pre-payment checkout tests across 4,059 stores and provides an [aggregate CSV](https://tallygator.com/research/agent-readiness-index-2026-11.csv). |
+| [#26 OpenShopGraph MCP](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/26) | Merged in `6eb617a` | Retail Shopping & Personal Assistants. The [project documentation](https://github.com/openshopgraph/mcp) describes source-dated merchant policies. Anonymous MCP discovery returned six tools marked read-only. The entry focuses on merchant policies and accepted payment methods. |
+| [#24 What AI Agents Buy Online](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/24) | Recorded in [PAPER_BACKLOG.md](PAPER_BACKLOG.md#monitor-for-publication-or-maturity) | Useful measurement framework for payment attribution. Retail evidence consists of third-party aggregates, and transfer-level attribution covers selected experiments. |
+| [#22 Car Listing Check MCP](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/22) | Deferred | The tool assesses completeness of supplied vehicle listings. Its incremental coverage of agentic merchant workflows is limited. |
+
 ## 2026-11-25 — Seven-PR screening
 
 Reviewed seven open PRs: six new submissions plus the previously deferred bilbop PR. Five were selected for inclusion with contributor history preserved and descriptions normalized; two were left open without action. No research-paper list, lifecycle role, or taxonomy heading was changed.
