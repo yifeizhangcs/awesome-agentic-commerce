@@ -264,6 +264,7 @@ This repository complements the survey:
 * [GitHub / BestPrice] BestPrice MCP: Read-Only Shopping Decisions, Product Search, Live Greek Merchant Offers with Delivered Totals, and Price History. [link](https://github.com/TheBestCo/bestprice-mcp)
 * [GitHub / Toolbox POD] Toolbox POD MCP: Custom Apparel Design, Draft Orders, and Checkout Handoff, with Optional Owner-Authorized, Spend-Capped Payments on Supported Clients. [link](https://github.com/Toolbox-POD/toolbox-pod-mcp)
 * [GitHub / within] within MCP: Read-Only Boutique Inventory Search, Size Lookup, and Delivered-Cost Estimates; No Ordering or Payments. [link](https://github.com/startupbuilders777/within-mcp)
+* [GitHub / OpenShopGraph] OpenShopGraph MCP: Read-Only Lookup of Merchant Return and Shipping Policies and Accepted Payment Methods, with Sources and Check Dates. [link](https://github.com/openshopgraph/mcp)
 * [OpenAI] Shopping Research in ChatGPT. [link](https://openai.com)
 * [OpenAI] Buy it in ChatGPT. [link](https://developers.openai.com)
 * [Perplexity] Shop like a Pro. [link](https://perplexity.ai)
