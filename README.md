@@ -33,6 +33,7 @@ This repository complements the survey:
 * [Shopify 2025] AI Agents: Harnessing Agentic AI for Ecommerce Businesses [link](https://www.shopify.com/blog/ai-agents)
 * [Industry Book 2026 / Stefan Hamann] Agentic Commerce: The Handbook for Commerce Strategy, Technology and Leadership. [link](https://www.agentic-commerce.sh/book/en/)
 * [Industry Whitepaper 2026 / Stefan Hamann] Agentic Commerce: Protocols, Standards, and Reference Architectures. [link](https://www.agentic-commerce.sh/library/developers-2026/)
+* [Industry Report 2026 / Tallygator] AI Agent Readiness Index: Pre-Payment Shopping Tests Across 4,059 Stores, with Platform-Level Results and an Aggregate CSV. [link](https://tallygator.com/research/agent-readiness-index)
 ---
 
 ## Part I: Commerce Pipeline (Survey Taxonomy)
