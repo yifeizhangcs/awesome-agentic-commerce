@@ -2,6 +2,10 @@
 
 This log records reviewed community suggestions, their final placement, and the public maintainer response. Project capabilities are based on the linked primary documentation; inclusion does not certify deployment, payment execution, security, or research quality.
 
+## 2026-12-05 — Fidem MCP
+
+[PR #27](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/27) by [fidem-team](https://github.com/fidem-team) was merged into Trust, Safety & Ecosystem Measurement. The entry describes a read-only merchant identity lookup using public business registers. The public MCP endpoint advertised two tools marked read-only. The provider's sample lookup returned a VAT registration with the company-name match field unset. The result covers public registration evidence and leaves payee identity and payment authorization to separate checks. See the [project documentation](https://github.com/fidemcheck/fidem-mcp).
+
 ## 2026-12-01 — Five-PR screening
 
 | PR | Decision | Evidence and placement |
