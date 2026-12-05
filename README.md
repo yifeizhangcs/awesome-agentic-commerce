@@ -271,7 +271,7 @@ This repository complements the survey:
 * [Amazon] Rufus: AI Shopping Assistant. [link](https://aws.amazon.com/solutions/amazon/one-amazon-lane/shopping-tools/)
 * [Amazon 2025] Buy for Me. [link](https://www.aboutamazon.com/news/retail/amazon-shopping-app-buy-for-me-brands)
 * [NeurIPS 2022] WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents. [link](https://arxiv.org/pdf/2207.01206)
-* [arXiv 2023] Intelligent Virtual Assistants with LLM-based Process Automation. [link](https://arxiv.org/pdf/2312.06677)
+* [KDD 2024 Applied Data Science Track] Intelligent Agents with LLM-based Process Automation. [link](https://doi.org/10.1145/3637528.3671646)
 * [arXiv 2024] TravelAgent: An AI Assistant for Personalized Travel Planning. [link](https://arxiv.org/pdf/2409.08069)
 * [CVPR 2024] Wear-Any-Way: Manipulable Virtual Try-on via Sparse Correspondence Alignment. [link](https://arxiv.org/pdf/2403.12965)
 * [ICML 2025] Position: Build Agent Advocates, Not Platform Agents. [link](https://proceedings.mlr.press/v267/kapoor25a.html)
@@ -356,6 +356,7 @@ This repository complements the survey:
 * [arXiv 2026] Iterating Toward Better Search: A Two-Agent Simulation Framework for Evaluating Agentic Search Architectures in E-Commerce. [link](https://arxiv.org/abs/2606.12924)
 * [arXiv 2026] ShopX: A Foundation Model for Intent-to-Item Fulfillment in Agentic Shopping. [link](https://arxiv.org/abs/2606.31693)
 * [arXiv 2026] RecGPT-V3 Technical Report. [link](https://arxiv.org/abs/2607.15591)
+* [arXiv 2026] WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce. [link](https://arxiv.org/abs/2611.30662)
 * [RecSys 2026] Melo: A Production LLM-Powered Music Recommendation Agent. [link](https://doi.org/10.1145/3773078.3831935)
 
 ### Platform Services & Enterprise Solutions
