@@ -166,6 +166,7 @@ This repository complements the survey:
 
 * [IEEE BigData 2025] CASE: An Agentic AI Framework for Enhancing Scam Intelligence in Digital Payments. [link](https://doi.org/10.1109/BigData66926.2025.11402424)
 * [GitHub] Zen7 Payment Agent: A Dedicated Payment Network. [link](https://github.com/Zen7-Labs/Zen7-Payment-Agent)
+* [GitHub] IMBA Wallet Agent MCP: Ed25519 REST API & MIT MCP servers for autonomous AI agent virtual Visa/Mastercard issuance, travel eSIMs, and gift cards funded in USDT. [link](https://github.com/IMBAwallet/agent-mcp)
 
 ---
 
