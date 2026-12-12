@@ -265,6 +265,7 @@ This repository complements the survey:
 * [GitHub / Toolbox POD] Toolbox POD MCP: Custom Apparel Design, Draft Orders, and Checkout Handoff, with Optional Owner-Authorized, Spend-Capped Payments on Supported Clients. [link](https://github.com/Toolbox-POD/toolbox-pod-mcp)
 * [GitHub / within] within MCP: Read-Only Boutique Inventory Search, Size Lookup, and Delivered-Cost Estimates; No Ordering or Payments. [link](https://github.com/startupbuilders777/within-mcp)
 * [GitHub / OpenShopGraph] OpenShopGraph MCP: Read-Only Lookup of Merchant Return and Shipping Policies and Accepted Payment Methods, with Sources and Check Dates. [link](https://github.com/openshopgraph/mcp)
+* [Inbox eSIM] Inbox eSIM MCP: Remote Server for Travel eSIM Plan Search in About 200 Places, Dated Price Comparison Across 100+ Brands, Phone Compatibility Check, and Checkout Handoff Where the Traveler Pays. [link](https://inboxesim.com/mcp-docs)
 * [OpenAI] Shopping Research in ChatGPT. [link](https://openai.com)
 * [OpenAI] Buy it in ChatGPT. [link](https://developers.openai.com)
 * [Perplexity] Shop like a Pro. [link](https://perplexity.ai)
