@@ -2,6 +2,21 @@
 
 This log records reviewed community suggestions, their final placement, and the public maintainer response. Project capabilities are based on the linked primary documentation; inclusion does not certify deployment, payment execution, security, or research quality.
 
+## 2026-12-15 — Community PR review
+
+| PR | Decision | Scope and evidence |
+|---|---|---|
+| [#28 Openbuy](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/28) | Merged into Trust, Safety & Ecosystem Measurement | The [merchant SDK](https://github.com/borjasolerme/Openbuy/tree/main/packages/merchant) checks signatures and spending rules, can request buyer approval, and signs receipts. The merchant handles the charge. |
+| [#29 IMBA Wallet](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/29) | Merged into Payment & Transaction Protocols | The [MCP integration](https://github.com/IMBAwallet/agent-mcp) separates catalog access from authenticated spending. It provides tools that an agent can call, so it belongs with infrastructure in Part II. |
+| [#30 Inbox eSIM](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/30) | Merged into Retail Shopping & Personal Assistants | The [listed tools](https://mcphq.org/servers/inbox-esim/) support plan comparison, device checks, and checkout links. Coverage counts vary across listings. |
+| [#31 CipherHouse](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/31) | Merged into Trust, Safety & Ecosystem Measurement | The [open-source classifier](https://github.com/cipherhouse-hq/x402-payer-signals) estimates payer behavior from settlement patterns. These labels cannot establish who authorized a purchase. |
+| [#24 What AI Agents Buy Online](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/24) | Closed, retained in [Paper Backlog](PAPER_BACKLOG.md#monitor-for-publication-or-maturity) | Revisit when transaction-level evidence or independent validation clarifies which purchases agents authorized. |
+| [#22 Car Listing Check MCP](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/22) | Closed | The proposed tool checks a supplied listing for completeness. Its role in a delegated merchant workflow remains unclear. |
+| [#19 AutoTasker Hub](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/19) | Closed | General search and social trend APIs add little commerce-specific coverage beyond the existing x402 examples. |
+| [#12 bilbop](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/12) | Closed | The contributor updated the documentation link. A [directory check](https://serverdex.io/server/io-github-bilbop1-bilbop-x402) confirms MCP discovery, but the underlying paid API remains unverified and the examples largely overlap existing paid APIs. |
+
+This review covered public documentation and tool listings. No purchases, card issuance, or payment tests were performed.
+
 ## 2026-12-05 — Fidem MCP
 
 [PR #27](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/27) by [fidem-team](https://github.com/fidem-team) was merged into Trust, Safety & Ecosystem Measurement. The entry describes a read-only merchant identity lookup using public business registers. The public MCP endpoint advertised two tools marked read-only. The provider's sample lookup returned a VAT registration with the company-name match field unset. The result covers public registration evidence and leaves payee identity and payment authorization to separate checks. See the [project documentation](https://github.com/fidemcheck/fidem-mcp).
