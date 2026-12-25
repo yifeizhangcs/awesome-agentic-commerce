@@ -436,6 +436,7 @@ This repository complements the survey:
 * [GitHub / AgentServices] AgentServices: Paid APIs for AI Agents via x402 USDC Micropayments on Base, with MCP Discovery. [link](https://github.com/vbkotecha/agentservices-api)
 * [Tanod] Tanod: Pay-per-call Tools for AI Agents via MCP and x402 USDC Payments. [link](https://tanod.dev/connect/)
 * [GitHub / IMBA Wallet] IMBA Wallet Agent MCP: Catalog Lookup and a Separate Prepaid USDT Spending API for Virtual Cards, Travel eSIMs, and Gift Cards. [link](https://github.com/IMBAwallet/agent-mcp)
+* [GitHub / NyxSynth] NyxSynth MCP: Zero-Dependency Python 3.12 MCP Server and HTTP 402 SDK with Persistent SQLite WAL Reservations, Spend Caps, Allowlists, and One-Call Kill Switch. [link](https://github.com/NyxSynth/nyxsynth-mcp)
 * [arXiv 2025] Secure Autonomous Agent Payments: Verifying Authenticity and Intent in a Trustless Environment. [link](https://arxiv.org/pdf/2511.15712)
 * [arXiv 2026] RAILS: Verification-Native Clearing For Agentic Commerce. [link](https://arxiv.org/abs/2606.08790)
 
