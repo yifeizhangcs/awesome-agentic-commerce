@@ -2,6 +2,10 @@
 
 This log records reviewed community suggestions, their final placement, and the public maintainer response. Project capabilities are based on the linked primary documentation; inclusion does not certify deployment, payment execution, security, or research quality.
 
+## 2026-12-29 — External listing request
+
+Following [MentionNetwork's invitation #179](https://github.com/MentionNetwork/awesome-agentic-commerce/issues/179), we submitted [PR #248](https://github.com/MentionNetwork/awesome-agentic-commerce/pull/248) to their **Related Awesome Lists** section. The entry identifies this repository as the research collection and links to its canonical homepage. The request was open at submission, pending upstream review.
+
 ## 2026-12-29 — Community PR review
 
 | PR | Decision | Scope and evidence |
