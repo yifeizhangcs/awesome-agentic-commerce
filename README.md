@@ -1,4 +1,6 @@
-# Awesome Agentic Commerce [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
+# ![Awesome Agentic Commerce](assets/banner.png)
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
 Research papers, benchmarks, and tools for AI agents that help people and businesses choose products, negotiate terms, authorize payments, and resolve problems after a purchase.
 
