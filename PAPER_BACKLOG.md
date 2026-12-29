@@ -1,6 +1,6 @@
 # Paper Backlog and Non-Core References
 
-Last audited: 2026-07-26
+Last updated: 2026-12-29
 
 This document preserves papers that were seriously considered for the Awesome Agentic Commerce collection but are not currently in the core `README.md`. Exclusion from the public list does not imply low quality. Common reasons include overlap with a stronger representative work, weak direct connection to delegated commerce, immature publication status, or the need to keep the historical foundations compact.
 
@@ -44,7 +44,6 @@ These works are directly relevant or potentially valuable, but should not yet ca
 | Work | Current Status | Theme | Current Concern | Reconsider When |
 |---|---|---|---|---|
 | [PayBench: A Benchmark for Unsafe Commercial Autonomy in AI Agents with Delegated Payment Authority](https://paybench.org/) | Independent benchmark project, 2026 | Delegated payment safety | Highly relevant, but currently independent, not peer reviewed, not archived on arXiv, and presented partly as a roadmap. | A stable dataset, complete results, archival preprint, or formal venue is available. |
-| [Whispers of Wealth: Red-Teaming Google's Agent Payments Protocol](https://arxiv.org/abs/2601.22569) | arXiv 2026 | Agent-payment protocol security | Timely but currently a preprint and closely tied to one protocol. | Formally accepted, materially expanded, or independently replicated. |
 | [SoK: Security of Autonomous LLM Agents in Agentic Commerce](https://arxiv.org/abs/2604.15367) | arXiv 2026 | Agentic-commerce security systematization | Scope is highly relevant, but publication status and authority are not yet sufficient for a core survey anchor. | Accepted at a recognized security, agents, or AI venue. |
 | [What AI Agents Buy Online: Evidence from Retail Orders and Crypto Payments](https://doi.org/10.5281/zenodo.24624920) | Zenodo preprint v2.3, 2026 ([English translation](https://dev.to/bemosha/what-ai-agents-buy-online-evidence-from-retail-orders-and-crypto-payments-39m9)) | Attribution and measurement of delegated payments | The study distinguishes assistant referrals, user-approved payments, and autonomous spending. Retail analysis reuses third-party aggregates, and task-linked transfers come from selected experimental runs. | Additional transaction-level authorization evidence or independent validation becomes available. |
 
@@ -57,7 +56,23 @@ These papers are useful e-commerce AI or data-infrastructure research, but they 
 | [SynthAVE: Scalable Synthetic Labeling for E-Commerce with LLM-Arena Validation](https://arxiv.org/abs/2607.07469) | arXiv 2026 | Product-attribute labeling and multi-LLM validation | The “arena” is a majority-vote ensemble of LLM judges, not interacting commercial agents. |
 | [Learning Reasons for Product Returns on E-Commerce](https://aclanthology.org/2024.ecnlp-1.1/) | ECNLP 2024 | Product-return reason prediction | Predicts return reasons but does not perform return, refund, dispute, or recourse actions. |
 
+## Adjacent Robotics and Visual Generation
+
+These papers moved out of the README on 2026-12-29. They remain useful technical background for work on perception, navigation, and product visualization.
+
+| Work | Status | Theme | Reason for deferral |
+|---|---|---|---|
+| [L3MVN: Leveraging Large Language Models for Visual Target Navigation](https://doi.org/10.1109/IROS55552.2023.10342512) | IROS 2023 | Visual target navigation | The experiments focus on locating household objects. Revisit for retail picking or stock retrieval under order constraints. |
+| [RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots](https://rpl.cs.utexas.edu/publications/2024/07/15/nasiriany-rss24-robocasa/) | RSS 2024 | Robot simulation | Kitchen tasks provide background for manipulation. Revisit when an evaluation connects the environment to retail fulfillment. |
+| [Mobility VLA: Multimodal Instruction Navigation with Long-Context VLMs and Topological Graphs](https://proceedings.mlr.press/v270/xu25b.html) | CoRL 2025 | Instruction navigation | The navigation policy follows multimodal directions in a mapped environment. Its link to order fulfillment is indirect. |
+| [AssistantX: An LLM-Powered Proactive Assistant in Collaborative Human-Populated Environments](https://doi.org/10.1109/IROS60139.2025.11246901) | IROS 2025 | Proactive office assistance | The evaluation focuses on human–robot collaboration in an office. Warehouse and retail tasks have more direct coverage in the main list. |
+| [Wear-Any-Way: Manipulable Virtual Try-on via Sparse Correspondence Alignment](https://arxiv.org/pdf/2403.12965) | CVPR 2024 | Virtual try-on | The evaluation measures control over garment appearance. Revisit if the model is evaluated within an interactive shopping decision. |
+| [FashionPose: Unified Text-Driven Fashion Synthesis with Joint Geometric and Photometric Control](https://arxiv.org/abs/2507.13311) | arXiv 2025 | Fashion image synthesis | The model controls pose and lighting in generated images. Its relevance is primarily to content production. |
+
 ## Curation Notes
+
+- In December 2026, [Whispers of Wealth](https://doi.org/10.1109/IMNS67862.2026.11655291) moved to the README under Trust, Safety & Ecosystem Measurement after publication at IEEE IMNS. The [earlier preprint](https://arxiv.org/abs/2601.22569) used a different subtitle.
+- RT-2 and RoboFactory remain in Part II for embodied systems. LORE, LREF, and the CIKM query-rewriting paper remain in Part II for search infrastructure. Their evaluations focus on component capabilities.
 
 - `AgenticPay` is retained in the core list as negotiation and evaluation work, not as a payment-clearing system.
 - `Market-Bench` is retained as a multi-agent procurement, pricing, and market-outcome benchmark, not as a real delegated commerce deployment.

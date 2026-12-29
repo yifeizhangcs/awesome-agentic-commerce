@@ -2,6 +2,24 @@
 
 This log records reviewed community suggestions, their final placement, and the public maintainer response. Project capabilities are based on the linked primary documentation; inclusion does not certify deployment, payment execution, security, or research quality.
 
+## 2026-12-29 — Community PR review
+
+| PR | Decision | Scope and evidence |
+|---|---|---|
+| [#35 RoamLoop](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/35) | Merged in `9c45e92` under Retail Shopping & Personal Assistants | The [catalog views](https://github.com/roamloop/roamloop/tree/main/ucp-offers) keep the seller, price, currency, and availability together for a specific variant. This addresses a practical [UCP lookup](https://github.com/Universal-Commerce-Protocol/ucp/blob/main/docs/specification/shopping/catalog/lookup.md#client-correlation) issue when results arrive in a different order. |
+| [#37 TxGuard](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/37) | Merged in `d558a80` under Trust, Safety & Ecosystem Measurement | The [documentation](https://github.com/idioma/txguard) and public MCP tool list describe unsigned transaction simulation, token approvals, and x402 payment request checks. The website's decision is advisory. The client can optionally pay for reports. |
+| [#32 Check Agent Handoff](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/32) | Deferred | The [exercise](https://github.com/fxjim/agent-commerce-guard/blob/main/skills/check-agent-handoff/scripts/check.cjs) evaluates supplied counters. A runnable two-agent checkout scenario with recorded effects would make the recovery claim easier to evaluate. |
+| [#34 Baywick](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/34) | Deferred | The [API](https://www.baywick.co.uk/openapi.json) covers UK property prices and affordability. The payment mechanism overlaps with existing x402 examples. |
+| [#36 R7Lab](https://github.com/yifeizhangcs/awesome-agentic-commerce/pull/36) | Deferred | The [tool catalog](https://github.com/R7lab/r7lab-mcp-actors) spans general market data and analysis. The proposed entry adds little coverage of delegated purchasing or settlement workflows. |
+
+The review used public documentation, source files, and discovery endpoints. Live transactions and payment controls were outside the review.
+
+### Literature checks
+
+The review covered 37 distinct arXiv-labeled works. Six received venue labels. [SimPersona](https://wang-lingyun.github.io/) and [TERMS-Bench](https://terms-bench.github.io/) report ICLR 2027 acceptance. [DeepShop](https://yanlingyong.net/publications/) is an ECIR 2027 Resource Paper. [CustomerSim](https://eval-interactive-agents-workshop.github.io/) appeared at the NeurIPS 2026 IAEval workshop. These entries retain manuscript links. The other two have publication records for [ACM Transactions on Recommender Systems](https://doi.org/10.1145/3845988) and the [ACSAC WAITI workshop](https://doi.org/10.1109/ACSACW69556.2025.00043).
+
+The [CIKM 2024 query-rewriting paper](https://doi.org/10.1145/3627673.3680109) and [WWW Companion 2025 LREF paper](https://doi.org/10.1145/3701716.3715246) now carry their proceedings labels. The [paper backlog](PAPER_BACKLOG.md#adjacent-robotics-and-visual-generation) records the six works moved out of the catalog.
+
 ## 2026-12-15 — Community PR review
 
 | PR | Decision | Scope and evidence |

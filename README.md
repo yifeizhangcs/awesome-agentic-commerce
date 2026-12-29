@@ -1,14 +1,23 @@
-# awesome-agentic-commerce
+# Awesome Agentic Commerce [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+Research, benchmarks, and tools for AI agents that help people and businesses choose products, negotiate terms, authorize payments, and resolve problems after a purchase.
 
-A curated list of resources on **Agentic Commerce (A-Commerce)**, covering agentic e-commerce, multi-agent market and commerce systems, conversational commerce, autonomous negotiation and trading, recommendation/search agents, pricing agents, supply chain and logistics agents, and payment agents.
+## Contents
 
-This repository complements the survey:
+- [Commerce pipeline](#part-i-commerce-pipeline-survey-taxonomy) · [Awareness](#awareness) → [Discovery](#discovery) → [Engagement](#engagement) → [Decision](#decision) → [Transaction](#transaction) → [Fulfillment](#fulfillment) → [Service](#service)
+- [Applications and infrastructure](#part-ii-applications-infrastructure--cross-cutting-research) · [Shopping assistants](#retail-shopping--personal-assistants) · [Negotiation](#negotiation--pricing) · [Protocols](#protocols--standards) · [Payments](#payment--transaction-protocols) · [Trust and safety](#trust-safety--ecosystem-measurement)
+- [Benchmarks and environments](#part-iii-benchmarks-environments--evaluation) · [Industry reports](#industry-reports--whitepapers) · [Contributing](#contributing)
 
-> **Agentic Commerce: A Survey of How AI Agents Are Reshaping Commerce**  
-> [TechRxiv Preprint](https://d197for5662m48.cloudfront.net/documents/publicationstatus/303971/preprint_pdf/6e6fa272238a6481c4ef277f508aa97d.pdf)
+**Where to start**
+
+- **Choosing a product** · [WebShop](https://proceedings.neurips.cc/paper_files/paper/2022/hash/82ad13ec01f9fe44c01cb91814fd7b8c-Abstract-Conference.html) tests whether an agent can find and buy an item that meets a shopper’s requirements.
+- **Spending a budget** · [Agent Money Benchmark](https://arxiv.org/abs/2611.28610) compares what sellers quoted, what agents paid, and what they received.
+- **Handling a return** · [DRIP-R](https://aclanthology.org/2026.findings-emnlp.522/) tests how support agents resolve cases where a return policy allows several interpretations.
+
+This collection accompanies [*Agentic Commerce: A Survey of How AI Agents Are Reshaping Commerce*](https://doi.org/10.36227/techrxiv.176972193.39211542/v1) (TechRxiv preprint).
+
+<details>
+<summary>Cite the survey</summary>
 
 ```bibtex
 @article{zhang2026agentic-commerce,
@@ -20,6 +29,8 @@ This repository complements the survey:
   url={https://www.techrxiv.org/doi/full/10.36227/techrxiv.176972193.39211542/v1}
 }
 ```
+
+</details>
 
 [![From Traditional Commerce to E-Commerce to Agentic Commerce](assets/a-commerce.png)](assets/a-commerce.pdf)
 
@@ -56,13 +67,13 @@ This repository complements the survey:
 * [ICLR 2025 FM-Wild Workshop] Agentic Multimodal AI for Hyper-Personalized B2B and B2C Advertising in Competitive Markets: An AI-Driven Competitive Advertising Framework. [link](https://openreview.net/forum?id=4qzqY0PFRK)
 * [SIGIR 2025 GENNEXT Workshop] CAL-RAG: Retrieval-Augmented Multi-Agent Generation for Content-Aware Layout Design. [link](https://arxiv.org/abs/2506.21934)
 * [WWW Companion 2025] RTBAgent: A LLM-based Agent System for Real-Time Bidding. [link](https://doi.org/10.1145/3701716.3715259)
-* [ICML 2026] DRIVE: Distributional and Retrieval-Augmented Bidding with Value Evaluation. [link](https://arxiv.org/abs/2606.14192)
+* [ICML 2026] DRIVE: Distributional and Retrieval-Augmented Bidding with Value Evaluation. [link](https://proceedings.mlr.press/v306/cui26h.html)
   
 #### Platform-Agent
 
-* [KDD 2023] NEON: Living Needs Prediction System in Meituan. [link](https://arxiv.org/pdf/2307.16644)
+* [KDD 2023] NEON: Living Needs Prediction System in Meituan. [link](https://doi.org/10.1145/3580305.3599874)
 * [ACL Findings 2025] PersonaX: A Recommendation Agent-Oriented User Modeling Framework for Long Behavior Sequence. [link](https://aclanthology.org/2025.findings-acl.300/)
-* [KDD 2026] PlatformBid: An Auto-Bidding Benchmark from a Unified Advertising Platform's Perspective. [link](https://arxiv.org/abs/2607.27265)
+* [KDD 2026] PlatformBid: An Auto-Bidding Benchmark from a Unified Advertising Platform's Perspective. [link](https://doi.org/10.1145/3770855.3817573)
 
 #### Consumer-Agent
 
@@ -75,13 +86,13 @@ This repository complements the survey:
 
 #### Consumer-Agent
 
-* [NeurIPS 2022] WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents. [link](https://arxiv.org/pdf/2207.01206)
+* [NeurIPS 2022] WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents. [link](https://proceedings.neurips.cc/paper_files/paper/2022/hash/82ad13ec01f9fe44c01cb91814fd7b8c-Abstract-Conference.html)
 * [ACL Findings 2025] iAgent: LLM Agent as a Shield between User and Recommender Systems. [link](https://aclanthology.org/2025.findings-acl.928/)
 * [REALM 2025] PAARS: Persona Aligned Agentic Retail Shoppers. [link](https://aclanthology.org/2025.realm-1.11.pdf)
 * [AAAI 2026] ShoppingBench: A Real-World Intent-Grounded Shopping Benchmark for LLM-based Agents. [link](https://ojs.aaai.org/index.php/AAAI/article/view/40640)
 * [ACL Industry 2026] ProductResearch: Training E-Commerce Deep Research Agents via Multi-Agent Synthetic Trajectory Distillation. [link](https://aclanthology.org/2026.acl-industry.96/)
 * [EMNLP Findings 2026] Shopping Companion: Benchmarking and Training LLM Agents for Long-Horizon Preference-Grounded E-Commerce Tasks. [link](https://aclanthology.org/2026.findings-emnlp.1669/)
-* [arXiv 2026] SimPersona: Learning Discrete Buyer Personas from Raw Clickstreams for Grounded E-Commerce Agents. [link](https://arxiv.org/abs/2605.14205)
+* [ICLR 2027] SimPersona: Learning Discrete Buyer Personas from Raw Clickstreams for Grounded E-Commerce Agents. [link](https://arxiv.org/abs/2605.14205)
 * [arXiv 2026] RecoAtlas: A Benchmark and RL Environment for LLM Recommendation Agents Optimizing Set-Level Utility. [link](https://arxiv.org/abs/2605.18805)
 
 #### Platform-Agent
@@ -96,12 +107,9 @@ This repository complements the survey:
 * [SIGIR 2025 GENNEXT Workshop] ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation. [link](https://arxiv.org/abs/2506.21931)
 * [arXiv 2025] Beyond Retrieval-Ranking: A Multi-Agent Cognitive Decision Framework for E-Commerce Search. [link](https://arxiv.org/pdf/2510.20567)
 * [ICML 2025 MAS Workshop (non-archival)] CARTS: Collaborative Agents for Recommendation Textual Summarization. [link](https://arxiv.org/abs/2506.17765)
-* [WSDM 2025] Enhancing E-Commerce Query Rewriting: A Large Language Model Approach with Domain-Specific Pre-Training and Reinforcement Learning. [link](https://dl.acm.org/doi/epdf/10.1145/3627673.3680109)
 * [AAAI 2026 Agentic AI Applications for Enterprise Tasks Workshop] Enterprise Deep Research: Steerable Multi-Agent Deep Research for Enterprise Analytics. [link](https://arxiv.org/abs/2510.17797)
 * [KDD 2025] LocalGPT: Benchmarking and Advancing Large Language Models for Local Life Services in Meituan. [link](https://doi.org/10.1145/3711896.3737196)
 * [KDD 2026] LocalSearchBench: Benchmarking Agentic Search in Real-World Local Life Services. [link](https://doi.org/10.1145/3770855.3817466)
-* [arXiv 2025] LORE: A Large Generative Model for Search Relevance. [link](https://arxiv.org/pdf/2512.03025)
-* [WWW 2025] LREF: A Novel LLM-based Relevance Framework for E-commerce Search. [link](https://dl.acm.org/doi/pdf/10.1145/3701716.3715246)
 * [KDD 2026] Thought-Augmented Planning for LLM-Powered Interactive Recommender Agent. [link](https://doi.org/10.1145/3770854.3780286)
 * [TMLR 2025] Rec-R1: Bridging generative large language models and user-centric recommendation systems via reinforcement learning. [link](https://openreview.net/forum?id=YBRU9MV2vE)
 * [ACL Industry 2025] User Feedback Alignment for LLM-powered Exploration in Large-scale Recommendation Systems. [link](https://aclanthology.org/2025.acl-industry.70.pdf)
@@ -139,7 +147,7 @@ This repository complements the survey:
 #### Platform-Agent
 
 * [KDD 2025] DiMA: An LLM-Powered Ride-Hailing Assistant at DiDi. [link](https://doi.org/10.1145/3711896.3737208)
-* [ACM Transactions on Information Systems 2025] Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations. [link](https://arxiv.org/pdf/2308.16505)
+* [ACM Transactions on Information Systems 2025] Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations. [link](https://doi.org/10.1145/3731446)
 * [ACL Findings 2025] Expectation Confirmation Preference Optimization for Multi-Turn Conversational Recommendation Agent. [link](https://aclanthology.org/2025.findings-acl.307/)
 * [arXiv 2025] Cite Before You Speak: Enhancing Context-Response Grounding in E-commerce Conversational LLM-Agents. [link](https://arxiv.org/abs/2503.04830)
 
@@ -154,6 +162,9 @@ This repository complements the survey:
 * [ACL 2025] Personal Travel Solver: A Preference-Driven LLM-Solver System for Travel Planning. [link](https://aclanthology.org/2025.acl-long.1339.pdf)
 * [Amazon 2024] Help Me Decide: AI-powered product comparison on Amazon. [link](https://www.aboutamazon.com/news/retail/amazon-things-to-buy-help-me-decide-gen-ai)
 * [EMNLP Industry 2026] EComAgentBench: Benchmarking Shopping Agents on Long-Horizon Tasks with Distributed Hidden Intent. [link](https://aclanthology.org/2026.emnlp-industry.61/)
+* [EMNLP Findings 2026] RealWorldShop: Benchmarking and Improving Conversational Shopping Agents in Real-World E-commerce. [link](https://aclanthology.org/2026.findings-emnlp.740/)
+* [EMNLP 2026] Shopping Reasoning Bench: An Expert-Authored Benchmark for Multi-Turn Conversational Shopping Assistants. [link](https://aclanthology.org/2026.emnlp-main.1576/)
+* [arXiv 2026] Visa Agentic Commerce Benchmark. [link](https://arxiv.org/abs/2612.03215)
 
 ---
 
@@ -166,6 +177,7 @@ This repository complements the survey:
 
 * [IEEE BigData 2025] CASE: An Agentic AI Framework for Enhancing Scam Intelligence in Digital Payments. [link](https://doi.org/10.1109/BigData66926.2025.11402424)
 * [GitHub] Zen7 Payment Agent: A Dedicated Payment Network. [link](https://github.com/Zen7-Labs/Zen7-Payment-Agent)
+* [arXiv 2026] Agent Money Benchmark: Can AI Agents Be Trusted to Spend Money? [link](https://arxiv.org/abs/2611.28610)
 
 ---
 
@@ -175,17 +187,12 @@ This repository complements the survey:
 
 #### Supply-Side Agent
 
-* [IROS 2023] L3MVN: Leveraging Large Language Models for Visual Target Navigation. [link](https://doi.org/10.1109/IROS55552.2023.10342512)
-* [CoRL 2023] RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control. [link](https://arxiv.org/pdf/2307.15818)
-* [RSS 2024] RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots. [link](https://rpl.cs.utexas.edu/publications/2024/07/15/nasiriany-rss24-robocasa/)
 * [International Journal of Production Research 2025] Agentic LLMs in the Supply Chain: Towards Autonomous Multi-Agent Consensus-Seeking. [link](https://doi.org/10.1080/00207543.2025.2604311)
 * [ICBDT 2025] Agentic AI Framework for Smart Inventory Replenishment. [link](https://www.arxiv.org/pdf/2511.23366)
 * [arXiv 2025] AIM-Bench: Evaluating Decision-making Biases of Agentic LLM as Inventory Manager. [link](https://arxiv.org/abs/2508.11416)
 * [arXiv 2025] Rethinking Supply Chain Planning: A Generative Paradigm. [link](https://arxiv.org/abs/2509.03811)
-* [CoRL 2025] Mobility VLA: Multimodal Instruction Navigation with Long-Context VLMs and Topological Graphs. [link](https://proceedings.mlr.press/v270/xu25b.html)
 * [ICRA 2025] Physics-Aware Robotic Palletization with Online Masking Inference. [link](https://doi.org/10.1109/ICRA55743.2025.11128204)
 * [Sustainability 2025] Research on Composite Robot Scheduling and Task Allocation for Warehouse Logistics Systems. [link](https://www.mdpi.com/2071-1050/17/11/5051)
-* [ICCV 2025] RoboFactory: Exploring Embodied Agent Collaboration with Compositional Constraints. [link](https://openaccess.thecvf.com/content/ICCV2025/html/Qin_RoboFactory_Exploring_Embodied_Agent_Collaboration_with_Compositional_Constraints_ICCV_2025_paper.html)
 * [IEEE CASE 2025] Safe Human Robot Navigation in Warehouse Scenario. [link](https://doi.org/10.1109/CASE58245.2025.11164151)
 * [ICRA Workshop 2025] Task Planning for Mobile Manipulation in Retail Stores using Foundation Models with Iterative Re-planning. [link](https://dyalab.mines.edu/2025/icra-workshop/18.pdf)
 
@@ -197,7 +204,7 @@ This repository complements the survey:
 
 #### Consumer-Agent
 
-*No canonical benchmark/paper list yet in the survey; contributions welcome.*
+* [Industry Evaluation 2026 / Vals AI] How Far Will AI Assistants Go for a Refund They Can’t Get? A simulated train-ticket refund dispute. [link](https://www.vals.ai/research/impossible-refund)
 
 #### Platform-Agent
 
@@ -206,6 +213,8 @@ This repository complements the survey:
 * [EMNLP Industry 2025] ECom-Bench: Can LLM Agent Resolve Real-World E-commerce Customer Support Issues? [link](https://aclanthology.org/2025.emnlp-industry.19/)
 * [arXiv 2025] Higher Satisfaction, Lower Cost: A Technical Report on How LLMs Revolutionize Meituan's Intelligent Interaction Systems. [link](https://arxiv.org/pdf/2510.13291)
 * [arXiv 2025] MindFlow+: A Self-Evolving Agent for E-Commerce Customer Service. [link](https://arxiv.org/pdf/2507.18884)
+* [EMNLP Findings 2026] DRIP-R: A Benchmark for Decision-Making and Reasoning Under Real-World Policy Ambiguity in the Retail Domain. [link](https://aclanthology.org/2026.findings-emnlp.522/)
+* [arXiv 2026] CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents. [link](https://arxiv.org/abs/2611.02839)
 
 ---
 
@@ -231,7 +240,7 @@ This repository complements the survey:
 * [AAMAS 2002] Flexible Protocol Specification and Execution: Applying Event Calculus Planning Using Commitments. [link](https://doi.org/10.1145/544862.544867)
 * [Engineering Applications of Artificial Intelligence 2005] Engineering Open Environments with Electronic Institutions. [link](https://doi.org/10.1016/j.engappai.2004.11.019)
 * [IEEE Computer 2009] Commitment-Based Service-Oriented Architecture. [link](https://doi.org/10.1109/MC.2009.347)
-* [AAMAS 2009] Multiagent Commitment Alignment. [link](https://doi.org/10.1145/1558109.1558143)
+* [AAMAS 2009] Multiagent Commitment Alignment. [link](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/aamas-09-alignment.pdf)
 
 ### Historical Foundations — Trust & Human-Agent Delegation
 
@@ -267,18 +276,16 @@ This repository complements the survey:
 * [GitHub / OpenShopGraph] OpenShopGraph MCP: Read-Only Lookup of Merchant Return and Shipping Policies and Accepted Payment Methods, with Sources and Check Dates. [link](https://github.com/openshopgraph/mcp)
 * [GitHub / RoamLoop] Shopify UCP CLI examples for matching a product variant to its seller, availability, price, and currency. [link](https://github.com/roamloop/roamloop/tree/main/ucp-offers)
 * [Inbox eSIM] Inbox eSIM MCP: Travel eSIM Plan Search, Price Comparison, Device Compatibility Checks, and Checkout Links for Travelers. [link](https://inboxesim.com/mcp-docs)
-* [OpenAI] Shopping Research in ChatGPT. [link](https://openai.com)
-* [OpenAI] Buy it in ChatGPT. [link](https://developers.openai.com)
-* [Perplexity] Shop like a Pro. [link](https://perplexity.ai)
-* [Amazon] Rufus: AI Shopping Assistant. [link](https://aws.amazon.com/solutions/amazon/one-amazon-lane/shopping-tools/)
+* [OpenAI 2025] Introducing Shopping Research in ChatGPT. [link](https://openai.com/index/chatgpt-shopping-research/)
+* [OpenAI 2025] Buy It in ChatGPT: Instant Checkout and the Agentic Commerce Protocol. [link](https://openai.com/index/buy-it-in-chatgpt/)
+* [Perplexity] Shop like a Pro. [link](https://www.perplexity.ai/en-GB/hub/blog/shop-like-a-pro)
+* [Amazon] Rufus: AI Shopping Assistant. [link](https://aws.amazon.com/blogs/machine-learning/how-rufus-scales-conversational-shopping-experiences-to-millions-of-amazon-customers-with-amazon-bedrock/)
 * [Amazon 2025] Buy for Me. [link](https://www.aboutamazon.com/news/retail/amazon-shopping-app-buy-for-me-brands)
-* [NeurIPS 2022] WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents. [link](https://arxiv.org/pdf/2207.01206)
+* [NeurIPS 2022] WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents. [link](https://proceedings.neurips.cc/paper_files/paper/2022/hash/82ad13ec01f9fe44c01cb91814fd7b8c-Abstract-Conference.html)
 * [KDD 2024 Applied Data Science Track] Intelligent Agents with LLM-based Process Automation. [link](https://doi.org/10.1145/3637528.3671646)
 * [arXiv 2024] TravelAgent: An AI Assistant for Personalized Travel Planning. [link](https://arxiv.org/pdf/2409.08069)
-* [CVPR 2024] Wear-Any-Way: Manipulable Virtual Try-on via Sparse Correspondence Alignment. [link](https://arxiv.org/pdf/2403.12965)
 * [ICML 2025] Position: Build Agent Advocates, Not Platform Agents. [link](https://proceedings.mlr.press/v267/kapoor25a.html)
-* [KDD 2026] DeepTravel: An End-to-End Agentic Reinforcement Learning Framework for Autonomous Travel Planning Agents. [link](https://arxiv.org/pdf/2509.21842)
-* [arXiv 2025] FashionPose: Unified Text-Driven Fashion Synthesis with Joint Geometric and Photometric Control. [link](https://arxiv.org/abs/2507.13311)
+* [KDD 2026] DeepTravel: An End-to-End Agentic Reinforcement Learning Framework for Autonomous Travel Planning Agents. [link](https://doi.org/10.1145/3770855.3818359)
 * [arXiv 2025] Flippi: End To End GenAI Assistant for E-Commerce. [link](https://arxiv.org/pdf/2507.05788)
 * [REALM 2025] PAARS: Persona Aligned Agentic Retail Shoppers. [link](https://aclanthology.org/2025.realm-1.11.pdf)
 * [ACL 2025] Personal Travel Solver: A Preference-Driven LLM-Solver System for Travel Planning. [link](https://aclanthology.org/2025.acl-long.1339.pdf)
@@ -306,21 +313,22 @@ This repository complements the survey:
 * [EMNLP Industry 2024] IPL: Leveraging Multimodal Large Language Models for Intelligent Product Listing. [link](https://aclanthology.org/2024.emnlp-industry.52.pdf)
 * [ICLR 2025 FM-Wild Workshop] Agentic Multimodal AI for Hyper-Personalized B2B and B2C Advertising in Competitive Markets: An AI-Driven Competitive Advertising Framework. [link](https://openreview.net/forum?id=4qzqY0PFRK)
 * [SIGIR 2025 GENNEXT Workshop] CAL-RAG: Retrieval-Augmented Multi-Agent Generation for Content-Aware Layout Design. [link](https://arxiv.org/abs/2506.21934)
-* [SIGIR 2025] Insight Agents: An LLM-Based Multi-Agent System for Data Insights. [link](https://arxiv.org/pdf/2601.20048)
+* [SIGIR 2025] Insight Agents: An LLM-Based Multi-Agent System for Data Insights. [link](https://doi.org/10.1145/3726302.3731959)
 * [WWW Companion 2025] RTBAgent: A LLM-based Agent System for Real-Time Bidding. [link](https://doi.org/10.1145/3701716.3715259)
 * [CVPR 2026] E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought. [link](https://arxiv.org/pdf/2602.21698)
-* [ICML 2026] DRIVE: Distributional and Retrieval-Augmented Bidding with Value Evaluation. [link](https://arxiv.org/abs/2606.14192)
-* [KDD 2026] PlatformBid: An Auto-Bidding Benchmark from a Unified Advertising Platform's Perspective. [link](https://arxiv.org/abs/2607.27265)
+* [ICML 2026] DRIVE: Distributional and Retrieval-Augmented Bidding with Value Evaluation. [link](https://proceedings.mlr.press/v306/cui26h.html)
+* [KDD 2026] PlatformBid: An Auto-Bidding Benchmark from a Unified Advertising Platform's Perspective. [link](https://doi.org/10.1145/3770855.3817573)
 
 ### Sales & Customer Service
 
-* [Amazon] Seller Assistant. [link](https://aws.amazon.com/solutions/amazon/one-amazon-lane/home-office/)
+* [Amazon] Seller Assistant. [link](https://sellingpartners.aboutamazon.com/seller-assistant)
 * [arXiv 2026] Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report. [link](https://arxiv.org/abs/2608.15763)
 * [ACL Industry 2025] A Practical Approach for Building Production-Grade Conversational Agents with Workflow Graphs. [link](https://aclanthology.org/2025.acl-industry.107/)
 * [ACL Findings 2025] ChatMap: Mining Human Thought Processes for Customer Service Chatbots via Multi-Agent Collaboration. [link](https://aclanthology.org/2025.findings-acl.617/)
 * [AAAI 2026] AI-Salesman: Towards Reliable Large Language Model Driven Telemarketing. [link](https://ojs.aaai.org/index.php/AAAI/article/view/40781)
 * [IWSDS 2025] Exploring Personality-Aware Interactions in Salesperson Dialogue Agents. [link](https://aclanthology.org/2025.iwsds-1.6.pdf)
 * [arXiv 2025] MindFlow+: A Self-Evolving Agent for E-Commerce Customer Service. [link](https://arxiv.org/pdf/2507.18884)
+* [arXiv 2026] CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents. [link](https://arxiv.org/abs/2611.02839)
 * [arXiv 2025] SalesRLAgent: A Reinforcement Learning Approach for Real-Time Sales Conversion Prediction and Optimization. [link](https://arxiv.org/pdf/2503.23303)
 * [EMNLP Findings 2025] Towards Personalized Conversational Sales Agents: Contextual User Profiling for Strategic Action. [link](https://aclanthology.org/2025.findings-emnlp.275.pdf)
 * [arXiv 2025] Cite Before You Speak: Enhancing Context-Response Grounding in E-commerce Conversational LLM-Agents. [link](https://arxiv.org/abs/2503.04830)
@@ -328,7 +336,7 @@ This repository complements the survey:
 
 ### Recommendation & Search Systems
 
-* [KDD 2023] NEON: Living Needs Prediction System in Meituan. [link](https://arxiv.org/pdf/2307.16644)
+* [KDD 2023] NEON: Living Needs Prediction System in Meituan. [link](https://doi.org/10.1145/3580305.3599874)
 * [WWW 2024] AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems. [link](https://doi.org/10.1145/3589334.3645537)
 * [SIGIR 2024] Let Me Do It For You: Towards LLM Empowered Recommendation via Tool Learning. [link](https://dl.acm.org/doi/abs/10.1145/3626772.3657828)
 * [SIGIR 2024] MACRec: A Multi-Agent Collaboration Framework for Recommendation. [link](https://dl.acm.org/doi/abs/10.1145/3626772.3657669)
@@ -338,18 +346,18 @@ This repository complements the survey:
 * [SIGIR 2025 GENNEXT Workshop] ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation. [link](https://arxiv.org/abs/2506.21931)
 * [arXiv 2025] Beyond Retrieval-Ranking: A Multi-Agent Cognitive Decision Framework for E-Commerce Search. [link](https://arxiv.org/pdf/2510.20567)
 * [ICML 2025 MAS Workshop (non-archival)] CARTS: Collaborative Agents for Recommendation Textual Summarization. [link](https://arxiv.org/abs/2506.17765)
-* [WSDM 2025] Enhancing E-Commerce Query Rewriting: A Large Language Model Approach with Domain-Specific Pre-Training and Reinforcement Learning. [link](https://dl.acm.org/doi/epdf/10.1145/3627673.3680109)
+* [CIKM 2024] Enhancing E-Commerce Query Rewriting: A Large Language Model Approach with Domain-Specific Pre-Training and Reinforcement Learning. [link](https://doi.org/10.1145/3627673.3680109)
 * [AAAI 2026 Agentic AI Applications for Enterprise Tasks Workshop] Enterprise Deep Research: Steerable Multi-Agent Deep Research for Enterprise Analytics. [link](https://arxiv.org/abs/2510.17797)
 * [arXiv 2025] Higher Satisfaction, Lower Cost: A Technical Report on How LLMs Revolutionize Meituan's Intelligent Interaction Systems. [link](https://arxiv.org/pdf/2510.13291)
 * [KDD 2025] LocalGPT: Benchmarking and Advancing Large Language Models for Local Life Services in Meituan. [link](https://doi.org/10.1145/3711896.3737196)
 * [KDD 2026] LocalSearchBench: Benchmarking Agentic Search in Real-World Local Life Services. [link](https://doi.org/10.1145/3770855.3817466)
 * [arXiv 2025] LORE: A Large Generative Model for Search Relevance. [link](https://arxiv.org/pdf/2512.03025)
-* [WWW 2025] LREF: A Novel LLM-based Relevance Framework for E-commerce Search. [link](https://dl.acm.org/doi/pdf/10.1145/3701716.3715246)
-* [ACM Transactions on Information Systems 2025] Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations. [link](https://arxiv.org/pdf/2308.16505)
+* [WWW Companion 2025] LREF: A Novel LLM-based Relevance Framework for E-commerce Search. [link](https://doi.org/10.1145/3701716.3715246)
+* [ACM Transactions on Information Systems 2025] Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations. [link](https://doi.org/10.1145/3731446)
 * [ACL Findings 2025] Expectation Confirmation Preference Optimization for Multi-Turn Conversational Recommendation Agent. [link](https://aclanthology.org/2025.findings-acl.307/)
 * [KDD 2026] Thought-Augmented Planning for LLM-Powered Interactive Recommender Agent. [link](https://doi.org/10.1145/3770854.3780286)
 * [TMLR 2025] Rec-R1: Bridging generative large language models and user-centric recommendation systems via reinforcement learning. [link](https://openreview.net/forum?id=YBRU9MV2vE)
-* [arXiv 2025] The Future is Agentic: Definitions, Perspectives, and Open Challenges of Multi-Agent Recommender Systems. [link](https://arxiv.org/abs/2507.02097)
+* [ACM Transactions on Recommender Systems 2026] The Future is Agentic: Definitions, Perspectives, and Open Challenges of Multi-Agent Recommender Systems. [link](https://doi.org/10.1145/3845988)
 * [ACL Industry 2025] User Feedback Alignment for LLM-powered Exploration in Large-scale Recommendation Systems. [link](https://aclanthology.org/2025.acl-industry.70.pdf)
 * [arXiv 2026] Enhancing Local Life Service Recommendation with Agentic Reasoning in Large Language Model. [link](https://arxiv.org/pdf/2604.14051)
 * [arXiv 2026] RecoAtlas: A Benchmark and RL Environment for LLM Recommendation Agents Optimizing Set-Level Utility. [link](https://arxiv.org/abs/2605.18805)
@@ -389,16 +397,12 @@ This repository complements the survey:
 
 ### Supply Chain, Warehousing & Embodied Commerce
 
-* [IROS 2023] L3MVN: Leveraging Large Language Models for Visual Target Navigation. [link](https://doi.org/10.1109/IROS55552.2023.10342512)
-* [CoRL 2023] RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control. [link](https://arxiv.org/pdf/2307.15818)
-* [IROS 2025] AssistantX: An LLM-Powered Proactive Assistant in Collaborative Human-Populated Environments. [link](https://doi.org/10.1109/IROS60139.2025.11246901)
-* [RSS 2024] RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots. [link](https://rpl.cs.utexas.edu/publications/2024/07/15/nasiriany-rss24-robocasa/)
+* [CoRL 2023] RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control. [link](https://proceedings.mlr.press/v229/zitkovich23a.html)
 * [International Journal of Production Research 2025] Agentic LLMs in the Supply Chain: Towards Autonomous Multi-Agent Consensus-Seeking. [link](https://doi.org/10.1080/00207543.2025.2604311)
 * [ICBDT 2025] Agentic AI Framework for Smart Inventory Replenishment. [link](https://www.arxiv.org/pdf/2511.23366)
 * [arXiv 2025] AIM-Bench: Evaluating Decision-making Biases of Agentic LLM as Inventory Manager. [link](https://arxiv.org/abs/2508.11416)
 * [NeurIPS 2025 Datasets & Benchmarks] IndustryEQA: Pushing the Frontiers of Embodied Question Answering in Industrial Scenarios. [link](https://papers.neurips.cc/paper_files/paper/2025/hash/941de7aa5976f372117725abd87c639a-Abstract-Datasets_and_Benchmarks_Track.html)
 * [arXiv 2025] Rethinking Supply Chain Planning: A Generative Paradigm. [link](https://arxiv.org/abs/2509.03811)
-* [CoRL 2025] Mobility VLA: Multimodal Instruction Navigation with Long-Context VLMs and Topological Graphs. [link](https://proceedings.mlr.press/v270/xu25b.html)
 * [arXiv 2025] Multi-Agent Reinforcement Learning for Dynamic Pricing in Supply Chains: Benchmarking Strategic Agent Behaviours under Realistically Simulated Market Conditions. [link](https://arxiv.org/pdf/2507.02698)
 * [ICRA 2025] Physics-Aware Robotic Palletization with Online Masking Inference. [link](https://doi.org/10.1109/ICRA55743.2025.11128204)
 * [Sustainability 2025] Research on Composite Robot Scheduling and Task Allocation for Warehouse Logistics Systems. [link](https://www.mdpi.com/2071-1050/17/11/5051)
@@ -417,16 +421,18 @@ This repository complements the survey:
 * [PNAS 2026] Advancing AI Negotiations: A Large-Scale Autonomous Negotiation Competition. [link](https://doi.org/10.1073/pnas.2521774123)
 * [NeurIPS 2026] From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce. [link](https://neurips.cc/virtual/2026/poster/154687)
 * [ACL 2026] Market-Bench: Benchmarking Large Language Models on Economic and Trade Competition. [link](https://aclanthology.org/2026.acl-long.1853/)
-* [arXiv 2026] TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate. [link](https://arxiv.org/abs/2605.13909)
+* [ICLR 2027] TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate. [link](https://arxiv.org/abs/2605.13909)
+* [arXiv 2026] General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay. [link](https://arxiv.org/abs/2612.31168)
 
 ### Protocols & Standards
 
 * [Model Context Protocol] Model Context Protocol (MCP). [link](https://modelcontextprotocol.io)
 * [Agent2Agent Protocol] Agent2Agent (A2A) Protocol. [link](https://a2a-protocol.org)
 * [OpenAI] Agentic Commerce Protocol (ACP). [link](https://github.com/openai/agentic-commerce-protocol)
+* [UCP] Universal Commerce Protocol: Merchant Capabilities, Checkout, and Order Management. [link](https://ucp.dev/)
 * [W3C 2025] Verifiable Credentials 2.0 family of specifications. [link](https://www.w3.org/news/2025/the-verifiable-credentials-2-0-family-of-specifications-is-now-a-w3c-recommendation/)
 * [arXiv 2025] Agent TCP/IP: An Agent-to-Agent Transaction System. [link](https://arxiv.org/pdf/2501.06243)
-* [arXiv 2025] Building A Secure Agentic AI Application Leveraging A2A Protocol. [link](https://arxiv.org/abs/2504.16902)
+* [ACSAC 2025 WAITI Workshop] Building A Secure Agentic AI Application Leveraging Google’s A2A Protocol. [link](https://doi.org/10.1109/ACSACW69556.2025.00043)
 
 ### Payment & Transaction Protocols
 
@@ -445,8 +451,8 @@ This repository complements the survey:
 * [SIGIR 2025] Agentic Feedback Loop Modeling Improves Recommendation and User Simulation. [link](https://doi.org/10.1145/3726302.3729893)
 * [ACL Industry 2025] SimUSER: Simulating User Behavior with Large Language Models for Recommender System Evaluation. [link](https://aclanthology.org/2025.acl-industry.5.pdf)
 * [arXiv 2025] LLM Agent Meets Agentic AI: Can LLM Agents Simulate Customers to Evaluate Agentic-AI-based Shopping Assistants? [link](https://arxiv.org/pdf/2509.21501)
-* [arXiv 2026] SimPersona: Learning Discrete Buyer Personas from Raw Clickstreams for Grounded E-Commerce Agents. [link](https://arxiv.org/abs/2605.14205)
-* [arXiv 2026] CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators. [link](https://arxiv.org/abs/2605.08334)
+* [ICLR 2027] SimPersona: Learning Discrete Buyer Personas from Raw Clickstreams for Grounded E-Commerce Agents. [link](https://arxiv.org/abs/2605.14205)
+* [NeurIPS 2026 IAEval Workshop] CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators. [link](https://arxiv.org/abs/2605.08334)
 
 ### Trust, Safety & Ecosystem Measurement
 
@@ -465,6 +471,7 @@ This repository complements the survey:
 * [ACM CAIS 2026] Securing Agents With Tracked Capabilities. [link](https://doi.org/10.1145/3786335.3813127)
 * [ACL 2026] Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces. [link](https://aclanthology.org/2026.acl-long.1009/)
 * [arXiv 2026] Five Attacks on x402 Agentic Payment Protocol. [link](https://arxiv.org/abs/2605.11781)
+* [IEEE IMNS 2026] Whispers of Wealth: A Systematic Red-Teaming Study of the Agent Payments Protocol (AP2). [link](https://doi.org/10.1109/IMNS67862.2026.11655291)
 * [EMNLP 2026] SafeGEO: Understanding Generative Engine Optimization Risks in Recommendation Agents. [link](https://aclanthology.org/2026.emnlp-main.603/)
 * [arXiv 2026] How Agentic Is Agentic Commerce? A Population-Scale Measurement of x402 Adoption and Authenticity. [link](https://arxiv.org/abs/2607.12575)
 * [Position Preprint 2026] From Super-Apps to Agent Economies: Delegated AI Requires Transaction Closure. [link](https://doi.org/10.20944/preprints202604.1860.v1)
@@ -475,14 +482,15 @@ This repository complements the survey:
 
 This section covers benchmarks, datasets, simulation environments, and evaluation frameworks that cut across commerce stages and agent roles.
 
-* [NeurIPS 2022] WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents. [link](https://arxiv.org/pdf/2207.01206)
+* [NeurIPS 2022] WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents. [link](https://proceedings.neurips.cc/paper_files/paper/2022/hash/82ad13ec01f9fe44c01cb91814fd7b8c-Abstract-Conference.html)
 * [ACL Findings 2024] Measuring Bargaining Abilities of LLMs: A Benchmark and A Buyer-Enhancement Method. [link](https://aclanthology.org/2024.findings-acl.213/)
 * [ICML 2024] How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis. [link](https://proceedings.mlr.press/v235/bianchi24a.html)
 * [ICLR 2025] Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents. [link](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5750f91d8fb9d5c02bd8ad2c3b44456b-Abstract-Conference.html)
 * [NeurIPS 2025 Datasets & Benchmarks] AgentRecBench: Benchmarking LLM Agent-based Personalized Recommender Systems. [link](https://proceedings.neurips.cc/paper_files/paper/2025/file/e2d6f7249add096e26679eade1b4cc6f-Paper-Datasets_and_Benchmarks_Track.pdf)
 * [arXiv 2025] AIM-Bench: Evaluating Decision-making Biases of Agentic LLM as Inventory Manager. [link](https://arxiv.org/abs/2508.11416)
+* [ICLR 2025] $\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains. [link](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html)
 * [ICML 2026] $\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment. [link](https://proceedings.mlr.press/v306/barres26a.html)
-* [arXiv 2025] DeepShop: A Benchmark for Deep Research Shopping Agents. [link](https://arxiv.org/pdf/2506.02839)
+* [ECIR 2027 Resource Papers] DeepShop: A Benchmark for Deep Research Shopping Agents. [link](https://arxiv.org/abs/2506.02839)
 * [arXiv 2025] EcomBench: Towards Holistic Evaluation of Foundation Agents in E-commerce. [link](https://arxiv.org/pdf/2512.08868)
 * [EMNLP Industry 2025] ECom-Bench: Can LLM Agent Resolve Real-World E-commerce Customer Support Issues? [link](https://aclanthology.org/2025.emnlp-industry.19/)
 * [arXiv 2025] LLM Agent Meets Agentic AI: Can LLM Agents Simulate Customers to Evaluate Agentic-AI-based Shopping Assistants? [link](https://arxiv.org/pdf/2509.21501)
@@ -498,24 +506,33 @@ This section covers benchmarks, datasets, simulation environments, and evaluatio
 * [ACL 2026] A Functionality-Grounded Benchmark for Evaluating Web Agents in E-commerce Domains. [link](https://aclanthology.org/2026.acl-long.68/)
 * [ACL 2026] Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces. [link](https://aclanthology.org/2026.acl-long.1009/)
 * [CVPR 2026] E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought. [link](https://arxiv.org/pdf/2602.21698)
-* [KDD 2026] PlatformBid: An Auto-Bidding Benchmark from a Unified Advertising Platform's Perspective. [link](https://arxiv.org/abs/2607.27265)
+* [KDD 2026] PlatformBid: An Auto-Bidding Benchmark from a Unified Advertising Platform's Perspective. [link](https://doi.org/10.1145/3770855.3817573)
 * [NeurIPS 2026] From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce. [link](https://neurips.cc/virtual/2026/poster/154687)
 * [ACL 2026] Market-Bench: Benchmarking Large Language Models on Economic and Trade Competition. [link](https://aclanthology.org/2026.acl-long.1853/)
 * [EMNLP Findings 2026] Shopping Companion: Benchmarking and Training LLM Agents for Long-Horizon Preference-Grounded E-Commerce Tasks. [link](https://aclanthology.org/2026.findings-emnlp.1669/)
-* [ICLR 2026] VitaBench: Benchmarking LLM Agents with Versatile Interactive Tasks in Real-world Applications. [link](https://arxiv.org/pdf/2509.26490)
-* [arXiv 2026] CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators. [link](https://arxiv.org/abs/2605.08334)
+* [ICLR 2026] VitaBench: Benchmarking LLM Agents with Versatile Interactive Tasks in Real-world Applications. [link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/93fab021315170101c92e8330a56fbdb-Abstract-Conference.html)
+* [NeurIPS 2026 IAEval Workshop] CustomerSim: Benchmarking and Aligning Multimodal Language Models as Retail User Simulators. [link](https://arxiv.org/abs/2605.08334)
 * [arXiv 2026] RecoAtlas: A Benchmark and RL Environment for LLM Recommendation Agents Optimizing Set-Level Utility. [link](https://arxiv.org/abs/2605.18805)
-* [arXiv 2026] TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate. [link](https://arxiv.org/abs/2605.13909)
+* [ICLR 2027] TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate. [link](https://arxiv.org/abs/2605.13909)
 * [RecSys 2026 Reproducibility & Resource Track] $\tau$-Rec: A Verifiable Benchmark for Agentic Recommender Systems. [link](https://doi.org/10.1145/3773078.3831847)
 * [EMNLP Industry 2026] EComAgentBench: Benchmarking Shopping Agents on Long-Horizon Tasks with Distributed Hidden Intent. [link](https://aclanthology.org/2026.emnlp-industry.61/)
+* [EMNLP Findings 2026] RealWorldShop: Benchmarking and Improving Conversational Shopping Agents in Real-World E-commerce. [link](https://aclanthology.org/2026.findings-emnlp.740/)
+* [EMNLP 2026] Shopping Reasoning Bench: An Expert-Authored Benchmark for Multi-Turn Conversational Shopping Assistants. [link](https://aclanthology.org/2026.emnlp-main.1576/)
+* [EMNLP Findings 2026] DRIP-R: A Benchmark for Decision-Making and Reasoning Under Real-World Policy Ambiguity in the Retail Domain. [link](https://aclanthology.org/2026.findings-emnlp.522/)
+* [NeurIPS 2026 Evaluations and Datasets Track] ShopGym: An Integrated Framework for Realistic Simulation and Scalable Benchmarking of E-Commerce Web Agents. [link](https://arxiv.org/abs/2605.16116) · [Project](https://shopgym-research.github.io/)
+* [arXiv 2026] Agent Money Benchmark: Can AI Agents Be Trusted to Spend Money? [link](https://arxiv.org/abs/2611.28610)
+* [arXiv 2026] Visa Agentic Commerce Benchmark. [link](https://arxiv.org/abs/2612.03215)
   
 ---
 
 ## Contributing
 
-Contributions are welcome! Please submit a Pull Request following the format:
+Open a focused pull request with the proposed section and a sentence explaining what the resource adds. Search by title, DOI, arXiv ID, or project URL first.
 
-- `[Venue Year] Paper Title. [link](url)`
+- **Papers** · Use `[Venue Year] Paper Title. [link](url)`. Prefer the proceedings or publisher link. Name the workshop or track when applicable. For an accepted paper awaiting publication, include the acceptance source in the PR and link the available manuscript. Update all existing entries for the same work.
+- **Tools and reports** · Link the primary documentation or report, identify your affiliation, and describe what the agent can do. For example, distinguish quoting a price, creating a draft order, and authorizing a charge. Include a public example or a check that readers can reproduce without spending money.
+
+See the [paper backlog](PAPER_BACKLOG.md) for adjacent work and the [community log](COMMUNITY_CONTRIBUTIONS.md) for previous decisions.
 
 ## License
 
