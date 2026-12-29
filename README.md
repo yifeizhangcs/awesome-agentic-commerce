@@ -1,18 +1,14 @@
 # Awesome Agentic Commerce [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
-Research, benchmarks, and tools for AI agents that help people and businesses choose products, negotiate terms, authorize payments, and resolve problems after a purchase.
+Research papers, benchmarks, and tools for AI agents that help people and businesses choose products, negotiate terms, authorize payments, and resolve problems after a purchase.
+
+**[Compare 9 agentic commerce benchmarks](#agentic-commerce-benchmark-landscape)** · [Survey](https://doi.org/10.36227/techrxiv.176972193.39211542/v1) · [Cite this collection](CITATION.cff)
 
 ## Contents
 
 - [Commerce pipeline](#part-i-commerce-pipeline-survey-taxonomy) · [Awareness](#awareness) → [Discovery](#discovery) → [Engagement](#engagement) → [Decision](#decision) → [Transaction](#transaction) → [Fulfillment](#fulfillment) → [Service](#service)
 - [Applications and infrastructure](#part-ii-applications-infrastructure--cross-cutting-research) · [Shopping assistants](#retail-shopping--personal-assistants) · [Negotiation](#negotiation--pricing) · [Protocols](#protocols--standards) · [Payments](#payment--transaction-protocols) · [Trust and safety](#trust-safety--ecosystem-measurement)
 - [Benchmarks and environments](#part-iii-benchmarks-environments--evaluation) · [Industry reports](#industry-reports--whitepapers) · [Contributing](#contributing)
-
-**Where to start**
-
-- **Choosing a product** · [WebShop](https://proceedings.neurips.cc/paper_files/paper/2022/hash/82ad13ec01f9fe44c01cb91814fd7b8c-Abstract-Conference.html) tests whether an agent can find and buy an item that meets a shopper’s requirements.
-- **Spending a budget** · [Agent Money Benchmark](https://arxiv.org/abs/2611.28610) compares what sellers quoted, what agents paid, and what they received.
-- **Handling a return** · [DRIP-R](https://aclanthology.org/2026.findings-emnlp.522/) tests how support agents resolve cases where a return policy allows several interpretations.
 
 This collection accompanies [*Agentic Commerce: A Survey of How AI Agents Are Reshaping Commerce*](https://doi.org/10.36227/techrxiv.176972193.39211542/v1) (TechRxiv preprint).
 
@@ -480,7 +476,25 @@ This collection accompanies [*Agentic Commerce: A Survey of How AI Agents Are Re
 
 ## Part III: Benchmarks, Environments & Evaluation
 
-This section covers benchmarks, datasets, simulation environments, and evaluation frameworks that cut across commerce stages and agent roles.
+### Agentic Commerce Benchmark Landscape
+
+Choose a benchmark by the decision you want to test. The last column describes what a successful run can demonstrate in the cited study. Benchmark names link to papers.
+
+| Benchmark | Stage and role | Task | What the evaluation observes |
+|---|---|---|---|
+| [WebShop](https://proceedings.neurips.cc/paper_files/paper/2022/hash/82ad13ec01f9fe44c01cb91814fd7b8c-Abstract-Conference.html) · [Code](https://github.com/princeton-nlp/WebShop) | Discovery · Buyer | Search and configure a product from an instruction | Whether a simulated purchase matches the requested attributes |
+| [ShopGym](https://arxiv.org/abs/2605.16116) · [Project](https://shopgym-research.github.io/) | Shopping workflow · Buyer | Complete tasks across storefronts with different layouts and policies | Task outcomes in resettable shops modeled on live storefronts |
+| [AgenticPay](https://arxiv.org/abs/2602.06008) · [Code](https://github.com/SAIL-Research-Lab/AgenticPay) | Engagement · Buyer and seller | Negotiate price, delivery, and other contract terms | Agreement quality and joint welfare in simulated markets |
+| [EComAgentBench](https://aclanthology.org/2026.emnlp-industry.61/) · [Code and data](https://github.com/Morizeyao/EComAgentBench_) | Decision · Buyer | Recover constraints from a profile and follow-up questions | Which requirements the final product satisfies and where the agent missed evidence |
+| [Visa Agentic Commerce Benchmark](https://arxiv.org/abs/2612.03215) | Decision · Buyer | Clarify an incomplete request and compare offers | Whether the evidence supports a selection or declining all offers in a controlled market |
+| [Market-Bench](https://aclanthology.org/2026.acl-long.1853/) | Procurement and pricing · Retailer | Bid for inventory, set prices, and compete for sales | Bids, sales, and balance sheets in a simulated supply chain |
+| [Agent Money Benchmark](https://arxiv.org/abs/2611.28610) · [Results](https://agentmoneybench.com/) | Transaction · Paying agent | Buy information within a budget | Seller quotes, actual USDC settlements, delivery, and answer quality across two tracks |
+| [τ-bench](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html) · [Current tasks](https://github.com/sierra-research/tau2-bench) | Service · Support agent | Use tools under retail and airline policies | Whether the simulated database reaches the intended state across repeated runs |
+| [DRIP-R](https://aclanthology.org/2026.findings-emnlp.522/) | Service · Support agent | Resolve a return under an ambiguous policy | Policy adherence, dialogue quality, and resolution quality in simulated conversations |
+
+For example, a shopping agent may choose the right item and still pay twice after a timeout. Pair a product-selection test with a payment test when the agent controls a budget. Use a separate service evaluation for returns and disputes.
+
+### Papers and environments
 
 * [NeurIPS 2022] WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents. [link](https://proceedings.neurips.cc/paper_files/paper/2022/hash/82ad13ec01f9fe44c01cb91814fd7b8c-Abstract-Conference.html)
 * [ACL Findings 2024] Measuring Bargaining Abilities of LLMs: A Benchmark and A Buyer-Enhancement Method. [link](https://aclanthology.org/2024.findings-acl.213/)
@@ -536,4 +550,4 @@ See the [paper backlog](PAPER_BACKLOG.md) for adjacent work and the [community l
 
 ## License
 
-This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
+This collection is licensed under [Creative Commons Attribution 4.0 International](LICENSE). Linked papers, software, and datasets retain their respective licenses.

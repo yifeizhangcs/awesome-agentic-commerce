@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this collection in your research, please cite the accompanying survey."
+title: "Awesome Agentic Commerce"
+type: dataset
+authors:
+  - name: "Awesome Agentic Commerce contributors"
+repository-code: "https://github.com/yifeizhangcs/awesome-agentic-commerce"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Agentic Commerce: A Survey of How AI Agents Are Reshaping Commerce"
+  authors:
+    - family-names: Zhang
+      given-names: Yifei
+    - family-names: Pan
+      given-names: Bo
+    - family-names: Zhu
+      given-names: Mengdan
+    - family-names: Pei
+      given-names: Jian
+    - family-names: Zhao
+      given-names: Liang
+  journal: TechRxiv
+  year: 2026
+  doi: "10.36227/techrxiv.176972193.39211542/v1"
+  url: "https://doi.org/10.36227/techrxiv.176972193.39211542/v1"

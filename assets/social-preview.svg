@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="title description">
+  <title id="title">Awesome Agentic Commerce</title>
+  <desc id="description">A shopping agent, a parcel, and a payment card above seven commerce stages, from awareness to service.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#102c49"/>
+      <stop offset="1" stop-color="#081831"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.3" fill="#7eacda" opacity=".35"/>
+    </pattern>
+    <marker id="tip" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
+      <path d="M0 0 6 3.5 0 7" fill="none" stroke="#76e2ce" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1280v640H0z"/>
+  <path fill="url(#dots)" d="M798 0h482v468H798z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#78e6cd" font-weight="bold">
+      <path d="M70 75h24l10 9 10-9h24v9h-20l-14 13-14-13H70zM70 90h17l17 16 17-16h17v9h-13l-21 19-21-19H70z"/>
+      <text x="158" y="105" font-size="25" letter-spacing="4">AWESOME</text>
+    </g>
+    <g fill="#f4f9ff" font-weight="bold" font-size="112" letter-spacing="-5">
+      <text x="65" y="235">Agentic</text>
+      <text x="65" y="350">Commerce</text>
+    </g>
+    <text x="72" y="423" fill="#c0d5e9" font-size="33">Research papers · Benchmarks · Protocols</text>
+    <g fill="none" stroke="#76e2ce" stroke-width="4" stroke-linecap="round" marker-end="url(#tip)">
+      <path d="M827 281C800 185 838 131 923 128"/>
+      <path d="M1127 148C1172 155 1201 197 1186 235"/>
+      <path d="M1090 422C1060 462 994 472 945 449"/>
+    </g>
+    <!-- Agent -->
+    <g transform="translate(946 78)" stroke-linejoin="round">
+      <path d="M80 29V6" stroke="#8fead6" stroke-width="7"/>
+      <circle cx="80" cy="4" r="10" fill="#8fead6"/>
+      <rect x="-10" y="62" width="180" height="42" rx="12" fill="#55b5b0"/>
+      <path d="M27 25H133Q160 25 160 53V108Q160 135 133 135H91L64 158V135H27Q0 135 0 108V53Q0 25 27 25Z" fill="#88e8d2" stroke="#cefff2" stroke-width="3"/>
+      <rect x="19" y="45" width="122" height="67" rx="27" fill="#0c2440"/>
+      <path d="M55 70v15M105 70v15" stroke="#abffea" stroke-width="12" stroke-linecap="round"/>
+    </g>
+    <!-- Parcel -->
+    <g transform="translate(769 292)" stroke="#102643" stroke-width="4" stroke-linejoin="round">
+      <path d="M0 42 91 0 182 42 91 86Z" fill="#d7e9ff"/>
+      <path d="M0 42 91 86V188L0 141Z" fill="#91beef"/>
+      <path d="M182 42 91 86V188L182 141Z" fill="#568bca"/>
+      <path d="M35 25 57 15 148 58V100L125 111V69Z" fill="#f7c17d"/>
+      <path d="M22 113 58 131M22 128 43 139" fill="none" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <!-- Payment card -->
+    <g transform="rotate(-12 1114 338)">
+      <rect x="1013" y="272" width="200" height="130" rx="18" fill="#ffbc84" stroke="#ffdbb6" stroke-width="3"/>
+      <path d="M1014 303h198v21h-198z" fill="#b95944"/>
+      <rect x="1033" y="342" width="36" height="26" rx="5" fill="#fff1c2" stroke="#ad5c49" stroke-width="2"/>
+      <path d="M1033 355h36m-19-13v26" stroke="#ad5c49" stroke-width="2"/>
+      <path d="M1088 359h15m13 0h15" stroke="#9c4b39" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g text-anchor="middle">
+      <path d="M130 534H1150" stroke="#52799d" stroke-width="3"/>
+      <g fill="#83e8d1" stroke="#0b2039" stroke-width="6">
+        <circle cx="130" cy="534" r="11"/><circle cx="300" cy="534" r="11"/>
+        <circle cx="470" cy="534" r="11"/><circle cx="640" cy="534" r="11"/>
+        <circle cx="810" cy="534" r="11"/><circle cx="980" cy="534" r="11"/>
+        <circle cx="1150" cy="534" r="11"/>
+      </g>
+      <g fill="#e0ecf9" font-size="22">
+        <text x="130" y="583">Awareness</text><text x="300" y="583">Discovery</text>
+        <text x="470" y="583">Engagement</text><text x="640" y="583">Decision</text>
+        <text x="810" y="583">Transaction</text><text x="980" y="583">Fulfillment</text>
+        <text x="1150" y="583">Service</text>
+      </g>
+    </g>
+  </g>
+</svg>
