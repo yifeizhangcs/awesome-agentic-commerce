@@ -453,6 +453,7 @@ This repository complements the survey:
 * [Fidem] Fidem MCP: Read-Only Merchant Identity Lookup Using Public Business Registers. [link](https://github.com/fidemcheck/fidem-mcp)
 * [GitHub / Openbuy] Openbuy: Merchant SDK for Agent Signature Checks, Spending Limits, Buyer Approval, and Signed Receipts with Merchant-Managed Payment Processing. [link](https://github.com/borjasolerme/Openbuy)
 * [GitHub / CipherHouse] x402 Payer Signals: Heuristic Classification of Payer Addresses from x402 Settlement Patterns on Base. [link](https://github.com/cipherhouse-hq/x402-payer-signals)
+* [GitHub / TxGuard] TxGuard: Pre-signing Checks for Agent Payments, Transaction Simulation, EIP-712 Approval Analysis, and x402 Merchant Verification (Non-Custodial). [link](https://github.com/idioma/txguard)
 * [ICLR 2025] Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents. [link](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5750f91d8fb9d5c02bd8ad2c3b44456b-Abstract-Conference.html)
 * [ICML 2025] Position: AI Agents Need Authenticated Delegation. [link](https://proceedings.mlr.press/v267/south25a.html)
 * [ACL 2025] The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection in LLM Agents. [link](https://aclanthology.org/2025.acl-long.1435/)
